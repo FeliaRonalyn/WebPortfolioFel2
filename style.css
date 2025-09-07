@@ -1,0 +1,166 @@
+html {
+    scroll-behavior: smooth; /* This is  the scrolling animation */
+}
+
+body {
+    background-image: url("12.jpg");
+    background-size: cover
+    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', serif;
+}
+
+nav {
+    background: indigo;
+    font-size: 19px;
+    padding: 50px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(23, 1, 23);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    color: rgb(191, 146, 246);
+    font-size: 70px;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(231, 154, 248);
+    font-size: 70px;
+    text-align: center;
+}
+
+h3 {
+    color: rgb(175, 86, 181);
+    text-align: center;
+}
+
+h4 {
+    color: rgb(246, 35, 126);
+    font-size: 60px;
+    text-align: center;
+}
+
+h5 {
+    color: rgb(166, 117, 222);
+    font-size: 30px;
+    text-align: center;
+}
+
+
+
+ul {
+    color: rgb(255, 230, 254);
+    font-size: 25px;
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
+
+p {
+    color: rgb(255, 230, 254);
+    font-size: 25px;
+    text-align: center;
+}
+
+button { /* This is the button and the simple design i made */
+    display: block;
+    margin: 30px auto;
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: indigo;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: purple;
+}
+
+
+aside {
+    color: rgb(255, 230, 254);
+    background-image: url("10.jpg");
+    background-size: cover;
+    width: 35%;
+    padding-left: 12px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-size: 25px;
+    box-sizing: border-box;
+}
+
+.about { /* This is the class about, and all the designs i made for it */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.about main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.profile-pic { /* This is the class profile, and all the designs i made for it, its about my profile pic */
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 45%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-top: 40px;
+}
+
+.pics { 
+    padding: 150px;
+    text-align: center;
+}
+
+.sky { /* This is the class sky, and all the designs i made for it. like the size boarder and so on */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 140px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.sky img {
+    width: 150%;
+    height: 320px;
+    object-fit: cover;  
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.sky img:hover { /* This is the class sky, and the animation(?) 04 the pictures in grid 3x3 */
+    transform: scale(1.05);
+}
+
+footer { /* This is the footer */
+    background-image: url("11.jpg");
+    background-size: cover;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    color: rgb(206, 103, 206);
+    font-size: 20px;
+}
